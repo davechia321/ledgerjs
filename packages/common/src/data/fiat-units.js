@@ -1,5 +1,8 @@
 //@flow
 import type { Unit } from "./types";
+console.warn(
+  "DEPRECATED: @ledgerhq/common/lib/data/fiat-units : use @ledgerhq/currencies instead"
+);
 // inspired by https://github.com/smirzaei/currency-formatter/blob/master/currencies.json
 const units: { [key: string]: Unit } = {
   AED: { name: "Emirati Dirham", code: "AED", symbol: "د.إ.‏", magnitude: 2 },
